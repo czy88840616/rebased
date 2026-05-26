@@ -2,6 +2,8 @@
 
 A git client based on the IntelliJ platform.
 
+This README includes quick pointers for installation, source checkout, and local build workflows.
+
 This project aims to be an open-source remake of the short-lived [jetbrains git client](https://youtrack.jetbrains.com/issue/IJPL-72504/Make-git-client-a-standalone-app#focus=Comments-27-12868395.0-0).
 It's basically just a JetBrains IDE with all the bundled plugins removed except the git integration, with some additional UI tweaks.
 
